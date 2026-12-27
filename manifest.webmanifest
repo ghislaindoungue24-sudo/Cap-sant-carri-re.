@@ -1,0 +1,16 @@
+{
+  "name": "Cap Santé & Carrière",
+  "short_name": "CSC",
+  "description": "Santé, études, carrière : nos 6 services à Yaoundé.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#102b46",
+  "theme_color": "#102b46",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
